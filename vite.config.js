@@ -7,6 +7,6 @@ const base = process.env.GITHUB_ACTIONS && repositoryName && !repositoryName.end
   : '/'
 
 export default defineConfig({
-  base,
+  base:'/',
   plugins: [react()],
 })
